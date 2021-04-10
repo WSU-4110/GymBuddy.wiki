@@ -11,4 +11,4 @@
 
 **Sprint Retrospectives**
 
-* [Sprint 1](https://github.com/WSU-4110/GymBuddy/wiki/_new)
+* [Sprint 1](https://github.com/WSU-4110/GymBuddy/wiki/Sprint-1-Retrospective-Meeting)
