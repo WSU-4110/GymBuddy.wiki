@@ -20,6 +20,6 @@
 
 **Meeting Minutes**
 
-* [Meeting Minutes (1 20 21) 4:00 PM](https://github.com/WSU-4110/GymBuddy/wiki/Meeting-Minutes-(1-20-21)-4:00-PM)
-* [Meeting-Minutes-(1-29-21)-6:00-PM](https://github.com/WSU-4110/GymBuddy/wiki/Meeting-Minutes-(1-29-21)-6:00-PM)
-* [Meeting-Minutes-(1-31-21)-11:00-AM](https://github.com/WSU-4110/GymBuddy/wiki/Meeting-Minutes-(1-31-21)-11:00-AM)
+* [Meeting Minutes (1/20/21) 4:00 PM](https://github.com/WSU-4110/GymBuddy/wiki/Meeting-Minutes-(1-20-21)-4:00-PM)
+* [Meeting-Minutes(1/29/21) 6:00 PM](https://github.com/WSU-4110/GymBuddy/wiki/Meeting-Minutes-(1-29-21)-6:00-PM)
+* [Meeting-Minutes(1/31/21) 11:00 AM](https://github.com/WSU-4110/GymBuddy/wiki/Meeting-Minutes-(1-31-21)-11:00-AM)
