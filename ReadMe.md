@@ -1,23 +1,23 @@
-Gym Buddy 
+# Gym Buddy Application
 
 Android app for public gym users,
 
-Technical Requirements:
+## Technical Requirements:
 
-•	Android Studio version …
-•	Firebase
-•	Java version ….
+* Android Studio version …
+* Firebase
+* Java version ….
 
-This app is developed by:
+## This app is developed by:
 
-•	Maher Abdou Aly 
-•	Kyle Carr 
-•	Bashar Nasir 
-•	Kevin Clause
-•	Ragib Miah
+* Maher Abdou Aly 
+* Kyle Carr 
+* Bashar Nasir 
+* Kevin Clause
+* Ragib Miah
 
  
-Installation:
+## Installation:
 
 To run our application, go to our GitHub repository, https://github.com/WSU-4110/GymBuddy
 Once cloned in a local repository, open android studio
