@@ -6,4 +6,4 @@
 **Sprint Plans**
 
 * [Sprint 1](https://github.com/WSU-4110/GymBuddy/wiki/Sprint-1)
-* [Sprint 2]()
+* [Sprint 2](https://github.com/WSU-4110/GymBuddy/wiki/_new)
