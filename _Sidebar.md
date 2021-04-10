@@ -10,3 +10,5 @@
 * [Sprint 3](https://github.com/WSU-4110/GymBuddy/wiki/Sprint-3-Planning-Report)
 
 **Sprint Retrospectives**
+
+*[Sprint 1](https://github.com/WSU-4110/GymBuddy/wiki/_new)
