@@ -4,9 +4,9 @@ Android app for public gym users,
 
 ## Technical Requirements:
 
-* Android Studio version …
+* Android Studio version 4.0
 * Firebase
-* Java version ….
+* Java version 16
 
 ## This app is developed by:
 
