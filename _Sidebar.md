@@ -2,6 +2,7 @@
 
 
 * [Home](https://github.com/WSU-4110/GymBuddy/wiki)
+* [ReadMe](https://github.com/WSU-4110/GymBuddy/wiki/ReadMe)
 
 **Sprint Plans**
 
