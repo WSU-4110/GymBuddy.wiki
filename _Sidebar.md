@@ -15,4 +15,7 @@
 * [Sprint 1](https://github.com/WSU-4110/GymBuddy/wiki/Sprint-1-Retrospective-Meeting)
 * [Sprint 2](https://github.com/WSU-4110/GymBuddy/wiki/Sprint-2-Retrospective-Meeting)
 * [Sprint 3](https://github.com/WSU-4110/GymBuddy/wiki/Sprint-3-Retrospective-Meeting)
+
+
+
 **Meeting Minutes**
