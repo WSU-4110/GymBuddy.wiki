@@ -33,3 +33,4 @@
 * [Scrum-Minutes (3/30/21) 5:30 PM](https://github.com/WSU-4110/GymBuddy/wiki/March-30,-2021)
 * [Scrum-Minutes (4/04/21) 5:30 PM](https://github.com/WSU-4110/GymBuddy/wiki/April-4,-2021)
 * [Scrum-Minutes (4/06/21) 5:30 PM](https://github.com/WSU-4110/GymBuddy/wiki/April-6,-2021)
+* [Scrum-Minutes (4/13/21) 5:30 PM](https://github.com/WSU-4110/GymBuddy/wiki/April-13,-2021)
