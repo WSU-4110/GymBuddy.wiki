@@ -5,7 +5,7 @@ for the front end:
 * user registration - Kyle Carr
 * display user information - Maher Abdou Aly
 * allow the user to change their information - Kevin Clause
-*begin work on HTML pages for front end - Maher Abdou Aly
+* begin work on HTML pages for front end - Maher Abdou Aly
 
 for the backend:
 * input validation - Bashar Nasir
