@@ -6,7 +6,7 @@ This repository contains the code of our GymBuddy 1.0 project, a mobile applicat
 
 The repository contains several files. Most are written in Java and some implement Google's Firebase with XML.
 
-## To run the application, download the files in the main branch. It is not yet published and deployable on a smart phone but you can run it on an emulator on Android Studio.
+### To run the application, download the files in the main branch. It is not yet published and deployable on a smart phone but you can run it on an emulator on Android Studio.
 
 ### A list of functionalities of the application:
 * Sign in & Registration
