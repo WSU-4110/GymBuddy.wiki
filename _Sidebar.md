@@ -28,4 +28,4 @@
 * [Scrum-Minutes (2/15/21) 3:00 PM](https://github.com/WSU-4110/GymBuddy/wiki/Meeting-Minutes-(2-15-21)-3:00-PM)
 * [Scrum-Minutes (2/17/21) 6:00 PM](https://github.com/WSU-4110/GymBuddy/wiki/Meeting-Minutes-(2-17-21)-6:00-PM)
 * [Scrum-Minutes (2/23/21) 5:30 PM](https://github.com/WSU-4110/GymBuddy/wiki/Meeting-Minutes-(2-23-21)-5:30-PM)
-* [Scrum-Minutes (3/05/21) 5:30 PM](https://github.com/WSU-4110/GymBuddy/wiki/Gymbuddy Meeting March 5, 2021)
+* [Scrum-Minutes (3/05/21) 5:30 PM](https://github.com/WSU-4110/GymBuddy/wiki/Gymbuddy-Meeting-March-5,-2021)
