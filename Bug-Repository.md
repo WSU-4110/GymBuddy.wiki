@@ -1,4 +1,4 @@
-### Bug 1
+### Bug Repository
 
 1. Issue: Android Studio code would not store the user credentials properly on its database on Firebase.
    Fixed: On Android Studio: Tools-->Firebase-->Authentication-->Install the plug-ins. (MAA)
