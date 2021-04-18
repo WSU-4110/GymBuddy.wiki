@@ -37,3 +37,4 @@
 
 **Bug repository**
 
+* [Bug repository](https://github.com/WSU-4110/GymBuddy/wiki/Bug-repository)
