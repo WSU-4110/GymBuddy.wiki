@@ -21,16 +21,10 @@ Cause: Bad merger
 Soln: We have relocated all android studio code to the "sprint4" branch and have re-label the android branch to include a warning.
 
 8: Issue: Android studio refused to run on on some desktops. Emulator also refused to run. 
-Cause: Unknown.  
-Soln: Ragib and Kevin have both used second computers and are now able to work in the IDE.
+   Cause: Unknown.  
+    Soln: Ragib and Kevin have both used second computers and are now able to work in the IDE.
 
 9: Issue: Code pulled from sprint4 was missing the android manifest file and as a result would not run.   
-Cause: Bad merger on sprint4 branch.    
-Soln: Used git revert to roll back the commits and ensured a proper merger of the code.
+   Cause: Bad merger on sprint4 branch.    
+    Soln: Used git revert to roll back the commits and ensured a proper merger of the code.
 
-
-10:
-3
-3
-
-3
