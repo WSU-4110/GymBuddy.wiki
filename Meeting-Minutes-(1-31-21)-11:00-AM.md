@@ -1,1 +1,1 @@
-* Discussed software requirements document/made changes.
+* Reviewed in detail the software requirements before submitting them and decided of the order of priority and realization on these requirements. Next meeting we will start to split the work to start coding.
