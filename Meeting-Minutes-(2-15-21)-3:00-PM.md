@@ -1,2 +1,2 @@
-* Project code review.
-* code tested.
+* We went over the code we have so far written and did some local code reviews. We also tested that everything worked as expected so far.
+* When members had issues, we directed them to appropriate YouTube tutorials and/or StakcOverFlow conversations.
