@@ -10,6 +10,7 @@
    Fixed: created a separate object for reference instead of calling it each time.
 
 4. Issue: user preferences page crashes when loaded
+   Fixed: there was an issue with the way it called to the database
 
 5: Issue: App defaults to home screen instead of login screen
 
@@ -27,4 +28,8 @@ Soln: Ragib and Kevin have both used second computers and are now able to work i
 9: Issue: Code pulled from sprint4 was missing the android manifest file and as a result would not run.    
 Cause: Bad merger on sprint4 branch.   
 Soln: Used git revert to roll back the commits and ensured a proper merger of the code.
+
+10: Issue: user can be matched with themselves
+
+
 
