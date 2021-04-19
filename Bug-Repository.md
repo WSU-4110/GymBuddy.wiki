@@ -22,7 +22,7 @@
 
 8: Issue: Android studio refused to run on on some desktops. Emulator also refused to run.
    Cause: Unknown.
-    Soln: Ragib and Kevin have both used second computers and are now able to work in the IDE.
+   Soln: Ragib and Kevin have both used second computers and are now able to work in the IDE.
 
 9: Issue: Code pulled from sprint4 was missing the android manifest file and as a result would not run.
    Cause: Bad merger on sprint4 branch.
