@@ -24,7 +24,7 @@ Soln: We have relocated all android studio code to the "sprint4" branch and have
 Cause: Unknown.   
 Soln: Ragib and Kevin have both used second computers and are now able to work in the IDE.
 
-9: Issue: Code pulled from sprint4 was missing the android manifest file and as a result would not run. 
+9: Issue: Code pulled from sprint4 was missing the android manifest file and as a result would not run.    
 Cause: Bad merger on sprint4 branch.   
 Soln: Used git revert to roll back the commits and ensured a proper merger of the code.
 
