@@ -5,7 +5,7 @@
 * [readme.md](https://github.com/WSU-4110/GymBuddy/wiki/readme.md)
 * [installation.md](https://github.com/WSU-4110/GymBuddy/wiki/installation.md)
 
-**Sprint Plans**
+**Sprint Plans/Backlog**
 
 * [Sprint 1](https://github.com/WSU-4110/GymBuddy/wiki/Sprint-1-Planning-Report)
 * [Sprint 2](https://github.com/WSU-4110/GymBuddy/wiki/Sprint-2-Planning-Report)
