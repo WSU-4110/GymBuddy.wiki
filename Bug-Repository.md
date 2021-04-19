@@ -13,8 +13,8 @@
 
 5: Issue: App defaults to home screen instead of login screen
 
-6: Issue: Messaging page crashed on click.   
-    Fixed: Resolved issue with the activity page and bad linking.
+6: Issue: Messaging page crashed on click.
+   Fixed: Resolved issue with the activity page and bad linking.
 
 7: Issue: Any Android code pulled from an "android" branch refused to run.  
 Cause: Bad merger    
