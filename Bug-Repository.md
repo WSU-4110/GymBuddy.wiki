@@ -27,3 +27,7 @@
 9: Issue: Code pulled from sprint4 was missing the android manifest file and as a result would not run.
    Cause: Bad merger on sprint4 branch.
     Soln: Used git revert to roll back the commits and ensured a proper merger of the code.
+10:
+3
+3
+3
