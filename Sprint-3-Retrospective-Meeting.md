@@ -6,7 +6,7 @@ What is working:
 
 
 What did not work:
-* The messaging part could not be transferred to Android Studio from react on time. The one in react did work though.
+* The messaging part could not be transferred to Android Studio from react on time, however the react based messaging app was fully functional.
 * The design of the app could be slightly improved
 
 
